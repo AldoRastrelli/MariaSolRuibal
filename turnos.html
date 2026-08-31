@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sacar turno | María Sol Ruibal</title>
+  <meta name="description" content="Reservá tu turno online con María Sol Ruibal, Licenciada en Terapia Ocupacional especialista en Terapia de la Mano. Florida, Vicente López." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="turnos.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="index.html" class="nav__brand">MS<span>Ruibal</span></a>
+    <nav class="nav__links">
+      <a href="index.html#sobre-mi">Sobre mí</a>
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#trayectoria">Trayectoria</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="section booking">
+    <div class="section__head">
+      <span class="section__kicker">Turnos</span>
+      <h1 class="section__title">Sacá tu turno online</h1>
+      <p class="booking__intro">Elegí el tipo de consulta, el día y el horario. Vas a recibir la confirmación en el momento.</p>
+    </div>
+
+    <div class="booking__card">
+      <section class="booking__step" id="stepTipo">
+        <h2>1 · ¿Es tu primera consulta?</h2>
+        <div class="booking__options">
+          <button type="button" class="option" data-type="nueva">
+            <strong>Sí, es mi primera vez</strong>
+            <span>La primera consulta requiere el espacio completo, por eso vas a ver solo días libres.</span>
+          </button>
+          <button type="button" class="option" data-type="recurrente">
+            <strong>No, ya soy paciente</strong>
+            <span>Elegí cualquier horario con lugar disponible.</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="booking__step" id="stepHorario" hidden>
+        <h2>2 · Elegí día y horario</h2>
+        <p class="booking__status" id="statusMsg" hidden></p>
+        <div class="booking__pills" id="dayList"></div>
+        <div class="booking__pills booking__pills--slots" id="slotList"></div>
+      </section>
+
+      <form class="booking__step" id="stepDatos" hidden>
+        <h2>3 · Tus datos</h2>
+        <p class="booking__summary" id="summaryMsg"></p>
+        <label>
+          Nombre y apellido
+          <input type="text" name="name" required maxlength="80" autocomplete="name" />
+        </label>
+        <label>
+          Teléfono
+          <input type="tel" name="phone" required maxlength="40" autocomplete="tel" placeholder="11 1234 5678" />
+        </label>
+        <label>
+          Email <small>(opcional)</small>
+          <input type="email" name="email" maxlength="80" autocomplete="email" />
+        </label>
+        <input type="text" name="website" class="booking__hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <p class="booking__status booking__status--error" id="errorMsg" hidden></p>
+        <button type="submit" class="btn btn--solid" id="submitBtn">Confirmar turno</button>
+      </form>
+
+      <section class="booking__step booking__done" id="stepListo" hidden>
+        <div class="booking__done-icon">✓</div>
+        <h2>¡Turno confirmado!</h2>
+        <p id="doneMsg"></p>
+        <p>Si necesitás cambiarlo o cancelarlo, escribinos por <a href="https://wa.me/5491156351203" target="_blank" rel="noopener">WhatsApp</a>.</p>
+        <a href="index.html" class="btn btn--ghost">Volver al inicio</a>
+      </section>
+    </div>
+
+    <p class="booking__fallback">¿Problemas para reservar? Escribinos por <a href="https://wa.me/5491156351203" target="_blank" rel="noopener">WhatsApp</a>.</p>
+  </main>
+
+  <footer class="footer">
+    <p>María Sol Ruibal · Licenciada en Terapia Ocupacional (UBA)</p>
+    <p class="footer__small">Florida, Vicente López</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="turnos.js"></script>
+</body>
+</html>
