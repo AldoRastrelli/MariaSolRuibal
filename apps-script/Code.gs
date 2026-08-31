@@ -8,11 +8,9 @@ var CONFIG = {
   newPatientTag: "[PRIMERA VEZ]",
   // Horarios de atencion por dia de semana (0 = domingo ... 6 = sabado)
   schedule: {
-    1: [{ start: "09:00", end: "13:00" }, { start: "14:00", end: "18:00" }],
-    2: [{ start: "09:00", end: "13:00" }, { start: "14:00", end: "18:00" }],
-    3: [{ start: "09:00", end: "13:00" }, { start: "14:00", end: "18:00" }],
-    4: [{ start: "09:00", end: "13:00" }, { start: "14:00", end: "18:00" }],
-    5: [{ start: "09:00", end: "13:00" }, { start: "14:00", end: "18:00" }]
+    2: [{ start: "12:00", end: "17:00" }],
+    5: [{ start: "12:00", end: "17:00" }],
+    6: [{ start: "12:00", end: "17:00" }]
   }
 };
 
